@@ -1,6 +1,6 @@
 const { Client, GatewayIntentBits } = require('discord.js');
 
-const DISCORD_TOKEN = 'MTU4MjQwOTkzNzc4OTc4ODE4Mg.GQ5P2E.SWjL5qlCm1B-7abIdEqYrXv1AAMxvnNfi6f2BA';
+client.login(process.env.DISCORD_TOKEN)
 const GEMINI_API_KEY = 'AQ.Ab8RN6J0dqRjTt_vrpDCe6yLhvOSOmiZH4oPspM2GoRotLe52A';
 
 const client = new Client({
@@ -57,4 +57,6 @@ client.on('messageCreate', async message => {
   }
 });
 
-client.login(DISCORD_TOKEN);
+client.login(process.env.DISCORD_TOKEN);
+
+
