@@ -1,6 +1,6 @@
 const { Client, GatewayIntentBits } = require('discord.js');
 
-client.login(process.env.DISCORD_TOKEN)
+
 const GEMINI_API_KEY = 'AQ.Ab8RN6J0dqRjTt_vrpDCe6yLhvOSOmiZH4oPspM2GoRotLe52A';
 
 const client = new Client({
